@@ -7,14 +7,14 @@ Disclaimer: This material was created in 2021 and is delivered as is.
 In this workshop, you can learn about the STM32H72x/3x series microcontrollers designed for high-performance and feature-rich applications. With a 550 MHz core, up to 1 Mbytes of embedded flash, and a comprehensive set of analog and digital peripherals, this MCU provides exceptional versatility.
 
 ## Prerequisites
-- STM32H735G-DK board
+- [STM32H735G-DK](https://www.st.com/en/evaluation-tools/stm32h735g-dk.html) board
 - Micro-USB cable
-- PC with preinstalled the following software:
-    - STM32CubeIDE (in version at least 1.5.0)
-    - STM32H7 Cube library (in version at least 1.8.0) to be installed from STM32CubeIDE (help -> Manage Embedded Software Packages -> STM32Cube MCU Packages)
-    - STM32CubeMonitor
-    - STM32CubeProgrammer (in version at least 2.5.0)
-    - Any terminal application (i.e. TeraTerm)
+- PC running Windows® with preinstalled the following software:
+    - [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html) (in version at least 1.5.0)
+    - [STM32CubeH7](https://www.st.com/en/embedded-software/stm32cubeh7.html) library (in version at least 1.8.0) 
+    - [STM32CubeMonitor](https://www.st.com/en/development-tools/stm32cubemonitor.html)
+    - [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) (in version at least 2.5.0)
+    - Any terminal application (i.e. [TeraTerm](https://teratermproject.github.io/index-en.html) )
 
 ## MOOC link 
 https://www.youtube.com/playlist?list=PLnMKNibPkDnG0QVUVl-X0ImaPiRWKmEOs
